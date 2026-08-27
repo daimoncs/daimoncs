@@ -1,38 +1,26 @@
-# Olá! Eu sou Daimon Isaias 👋
+Olá, eu sou Daimon Isaias 👋
+
+Estudante de Ciência da Computação | Entusiasta em Cibersegurança, IA & Deep Learning
+
+🚀 Sobre Mim
+
+ * 🧠 Foco de Estudo: Cibersegurança, Machine Learning, Deep Learning e Automação com LLMs.
+
+ * 💼 Visão de Negócios: Apaixonado por empreendedorismo, busco não apenas escrever código, mas criar produtos escaláveis que resolvam dores reais do mercado.
+
+ * 🌍 Preparando-me ativamente para o mercado global, aprimorando meu inglês para oportunidades internacionais.
 
 
+🛠️ Tecnologias e Ferramentas
 
-### 👨‍💻 Quem sou eu
+Linguagens & Versionamento
+ * Python | Git
 
-Sou um Estudante de Ciência da Computação, apaixonado por Segurança da Informação, por criar soluções inovadoras com automação e resolver problemas complexos. Atualmente, estou focado em aprimorar minhas habilidades em Cibersegurança e sempre em busca de novos desafios!
+Inteligência Artificial & Dados
+ * Deep Learning | LLMs | CrewAI | Google Colab
 
+Cibersegurança & Infraestrutura
+ * Kali Linux | Fundamentos e Frameworks de Defesa
 
-
-### 🛠️ Linguagens e Ferramentas
-
-*  **Front-end:** HTML, CSS, JavaScript, React
-
-*  **Back-end:** Python, Node.js
-
-*  **Design:** Figma
-
-*  **Outros:** Git, Metodologias Ágeis
-
-
-
-### 🚀 Projetos em Destaque
-
-*  [Nome do Projeto 1](link) - Breve descrição do que foi feito e tecnologias usadas.
-
-*  [Nome do Projeto 2](link) - Breve descrição do que foi feito e tecnologias usadas.
-
-
-
-### 📫 Como me encontrar
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/seuperfil)](https://linkedin.comin/daimon-isaias-a9819b2b9)
-
-[![Dev.to](https://img.shields.io/badge/-Dev.to-0A0A0A?style=flat-square&logo=dev.to&logoColor=white&link=https://dev.to/seuperfil)](https://dev.to/seuperfil)
-
-
-
+Hardware & Experimentação
+ * Arduino
