@@ -21,3 +21,7 @@ Cibersegurança & Infraestrutura
 
 Hardware & Experimentação
  * Arduino
+
+Cisco Badges
+
+https://www.credly.com/badges/97884bf5-7184-49a2-ab41-efe3bc765e69/public_url
