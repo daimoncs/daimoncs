@@ -10,11 +10,11 @@ Estudante de Ciência da Computação | Cibersegurança | IA | Deep Learning
 
 🛠️ Tecnologias e Ferramentas
 
-Linguagens & Versionamento
- * Python | Git
+Linguagens
+ * Python | HTML | CSS
 
-Inteligência Artificial & Dados
- * Deep Learning | LLMs | CrewAI | Google Colab
+Inteligência Artificial
+ * Deep Learning | LLMs | Google Colab
 
 Cibersegurança & Infraestrutura
  * Kali Linux | Fundamentos e Frameworks de Defesa
